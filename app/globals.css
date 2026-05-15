@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background: #0c0a09;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.gold-glow {
+  text-shadow:
+    0 0 10px rgba(212,175,55,.9),
+    0 0 25px rgba(212,175,55,.7),
+    0 0 50px rgba(212,175,55,.5);
+}
+
+.glass {
+  background: rgba(255,255,255,.05);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(212,175,55,.2);
+}

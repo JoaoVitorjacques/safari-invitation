@@ -1,5 +1,5 @@
 import { CalendarDays, Clock3, MapPin, Crown } from "lucide-react";
-import { invitation } from "@/app/src/data/invitation";
+import { invitation } from "@/src/data/invitation";
 
 export function EventInfo() {
   return (

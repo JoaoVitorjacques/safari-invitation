@@ -1,4 +1,4 @@
-import { invitation } from "@/app/src/data/invitation";
+import { invitation } from "@/src/data/invitation";
 
 export function WhatsappSection() {
   return (

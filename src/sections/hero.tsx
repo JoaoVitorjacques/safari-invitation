@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { invitation } from "@/app/src/data/invitation";
+import { invitation } from "@/src/data/invitation";
 
 export function Hero() {
   return (

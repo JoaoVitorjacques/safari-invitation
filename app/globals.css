@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "swiper/css";
+
+:root {
+  --gold: #d4af37;
+  --sunset: #f97316;
+  --dark: #0c0a09;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0c0a09;
+  color: white;
+  overflow-x: hidden;
+  font-family: var(--font-montserrat);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-cinzel);
+}
+
+.gold-glow {
+  text-shadow:
+    0 0 10px rgba(212, 175, 55, 0.7),
+    0 0 20px rgba(212, 175, 55, 0.5),
+    0 0 40px rgba(212, 175, 55, 0.3);
+}
+
+.safari-bg {
+  background:
+    radial-gradient(circle at top, rgba(249,115,22,0.12), transparent 40%),
+    linear-gradient(to bottom, #0c0a09, #1a1208);
+}
+
+.glass {
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(212,175,55,0.2);
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4af37;
+}
